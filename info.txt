@@ -1,1 +1,2 @@
 Lab work: Git + GitHub + Trello. Author: Nazar Laba
+Changes made in branch_Nazar
